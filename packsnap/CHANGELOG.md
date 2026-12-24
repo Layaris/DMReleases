@@ -11,6 +11,10 @@ Qui c'è la storia delle versioni. Le nuove versioni saranno pubblicate nella pa
 
 - Nessuna novità per ora
 
+## build 92 — 24 dicembre 2026
+
+- Miglioramenti e correzioni
+
 ## build 69 — 20 novembre 2026
 
 - Miglioramenti e correzioni
